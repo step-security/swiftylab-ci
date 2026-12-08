@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "SwiftyLab/ci",
+    "synced_tag": null,
+    "synced_commit": "91251d414bcd7f0587a1c99f17a1bfc1d43574ed",
+    "archived": false
+  }
+}
